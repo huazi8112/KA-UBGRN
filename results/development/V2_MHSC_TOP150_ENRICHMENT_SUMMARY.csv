@@ -1,0 +1,7 @@
+Lineage,Library,Top150_Unique_Targets,Bg_Size,Sig_FDR_lt_0_05,Top3_Terms
+mHSC-E,GO_Biological_Process_2023,85,691,0,"ERAD Pathway (GO:0036503) (FE=4.57, q=1.0000); DNA Metabolic Process (GO:0006259) (FE=1.96, q=1.0000); Cellular Response To Insulin Stimulus (GO:0032869) (FE=3.81, q=1.0000)"
+mHSC-E,KEGG_2021_Human,85,691,0,"RNA transport (FE=4.43, q=1.0000); Pyruvate metabolism (FE=4.65, q=1.0000); Central carbon metabolism in cancer (FE=3.87, q=1.0000)"
+mHSC-GM,GO_Biological_Process_2023,112,618,0,"DNA-templated Transcription (GO:0006351) (FE=2.65, q=1.0000); Protein-Containing Complex Assembly (GO:0065003) (FE=2.27, q=1.0000); B Cell Receptor Signaling Pathway (GO:0050853) (FE=3.18, q=1.0000)"
+mHSC-GM,KEGG_2021_Human,112,618,0,"cGMP-PKG signaling pathway (FE=3.31, q=1.0000); Protein processing in endoplasmic reticulum (FE=2.45, q=1.0000); TNF signaling pathway (FE=2.45, q=1.0000)"
+mHSC-L,GO_Biological_Process_2023,39,525,0,"Protein Modification Process (GO:0036211) (FE=2.68, q=1.0000); Dephosphorylation (GO:0016311) (FE=5.36, q=1.0000); Positive Regulation Of Lymphocyte Differentiation (GO:0045621) (FE=5.36, q=1.0000)"
+mHSC-L,KEGG_2021_Human,39,525,0,"Viral carcinogenesis (FE=5.53, q=0.6126); Alzheimer disease (FE=6.64, q=0.6126); C-type lectin receptor signaling pathway (FE=6.64, q=0.6126)"

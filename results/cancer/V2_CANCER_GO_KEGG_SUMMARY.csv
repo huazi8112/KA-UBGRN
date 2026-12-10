@@ -1,0 +1,5 @@
+Cohort,Library,Top200_Unique_Targets,Bg_Size,Sig_FDR_lt_0_05,Top3_Terms
+Human_Liver_HCC_25D,GO_Biological_Process_2023,27,614,0,"Negative Regulation Of Cytokine Production (GO:0001818) (FE=8.89, q=0.1711); Protein-Containing Complex Assembly (GO:0065003) (FE=5.55, q=0.1711); Cholesterol Transport (GO:0030301) (FE=7.41, q=0.1711)"
+Human_Liver_HCC_25D,KEGG_2021_Human,27,614,0,"AGE-RAGE signaling pathway in diabetic complications (FE=8.82, q=0.4186); Cholesterol metabolism (FE=5.88, q=0.5402); Lipid and atherosclerosis (FE=3.27, q=0.5402)"
+Pancreas_PDAC_24D,GO_Biological_Process_2023,79,597,4,"Negative Regulation Of Cell Cycle (GO:0045786) (FE=6.12, q=0.0210); Response To Unfolded Protein (GO:0006986) (FE=4.39, q=0.0210); Cellular Response To Heat (GO:0034605) (FE=5.35, q=0.0262)"
+Pancreas_PDAC_24D,KEGG_2021_Human,79,597,0,"MAPK signaling pathway (FE=3.51, q=0.0696); Estrogen signaling pathway (FE=2.91, q=0.0864); Mitophagy (FE=4.39, q=0.0864)"

@@ -1,0 +1,18 @@
+{
+  "covered_tf_fn": 264,
+  "covered_tf_fp": 313,
+  "covered_tf_precision": 0.5,
+  "covered_tf_recall": 0.542461,
+  "covered_tf_tp": 313,
+  "covered_tfs": 21,
+  "dataset": "HillSDE_Synthetic",
+  "generator": "SelfBuilt_HillKinetics_SDE_with_IndependentNoisyMotifPrior",
+  "n_cells": 500,
+  "n_genes": 250,
+  "n_tfs": 30,
+  "prior_fp_ratio": 1.0,
+  "prior_tp_recall": 0.55,
+  "seed": 2026,
+  "suite_ver": "v5.4.2_new3ds_audited",
+  "uncovered_tfs": 9
+}
