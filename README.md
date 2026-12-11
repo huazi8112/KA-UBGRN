@@ -1,11 +1,11 @@
 # KA-UBGRN: Coverage-Aware Kolmogorov–Arnold Prior Fusion for Unseen Transcription Factors in Single-Cell Regulatory Networks
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.10–3.12](https://img.shields.io/badge/Python-3.10--3.12-green.svg)](requirements.txt)
+[![License (code): MIT](https://img.shields.io/badge/License%20(code)-MIT-blue.svg)](LICENSE)
+[![Python: 3.10–3.12](https://img.shields.io/badge/Python-3.10--3.12-green.svg)](requirements.txt)
+[![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-blue.svg)](CITATION.cff)
+[![DOI: 10.5281/zenodo.25082951](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25082951-blue.svg)](https://doi.org/10.5281/zenodo.25082951)
 
-**Local v1.0.1 candidate — not yet published.** The [v1.0.0 DOI](https://doi.org/10.5281/zenodo.25031066) identifies the historical archive only; it does not identify these candidate files. See [REPRODUCIBILITY_MATRIX.md](REPRODUCIBILITY_MATRIX.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before any public release.
-
-Official standalone Python package, bundled synthetic benchmark, SHA-256-verified manuscript source tables, and figure-generation scripts for **KA-UBGRN**:
+Official implementation of KA-UBGRN, including source code, benchmark resources, experimental results, and scripts for data preparation, experimental reproduction, and figure generation.
 
 > **KA-UBGRN: Coverage-Aware Kolmogorov–Arnold Prior Fusion for Unseen Transcription Factors in Single-Cell Regulatory Networks**    
 > Meng Zhao<sup>1,3,#</sup>, Yuhan Sun<sup>2,#</sup>, Zhigang Wang<sup>1,3</sup>, and Haohua Wang<sup>1,3,*</sup>  
@@ -60,11 +60,11 @@ KA-UBGRN/
 ├── figures/                            # Publication-ready manuscript Figures 1–5 (PDF & PNG)
 ├── DATA_SOURCES.md                     # Upstream versions, preprocessing steps, and scope breakdown
 ├── VERIFICATION.md                     # Live standalone verification report against locked manuscript numbers
-├── REPRODUCIBILITY_MATRIX.md           # Current candidate-specific experiment status
+├── REPRODUCIBILITY_MATRIX.md           # Current v1.0.1 experiment status
 ├── THIRD_PARTY_NOTICES.md              # Asset-level provenance and rights review
-├── FILE_MANIFEST.csv                   # SHA-256 for each candidate payload file
+├── FILE_MANIFEST.csv                   # SHA-256 for each release payload file
 ├── requirements.txt                    # Exact verified package versions (including pyarrow)
-└── LICENSE                             # MIT License
+└── LICENSE                             # MIT License (original software code and documentation)
 ```
 
 ---
@@ -139,13 +139,15 @@ See [`VERIFICATION.md`](VERIFICATION.md) for measured agreement and remaining di
 
 ## Citation
 
-Historical v1.0.0 archive: [Zenodo DOI 10.5281/zenodo.25031066](https://doi.org/10.5281/zenodo.25031066). This **unpublished candidate has no version DOI yet**; do not cite the historical DOI as its identifier.
+Software archive v1.0.1: reserved Zenodo Version DOI [10.5281/zenodo.25082951](https://doi.org/10.5281/zenodo.25082951). It becomes registered and the ZIP becomes publicly accessible only after Zenodo Publish. This is a software archive DOI, not a paper DOI. The [historical v1.0.0 DOI](https://doi.org/10.5281/zenodo.25031066) identifies the previous archive only.
 
 ```bibtex
 @misc{zhao2026kaubgrn,
   title  = {KA-UBGRN: Coverage-Aware Kolmogorov--Arnold Prior Fusion for Unseen Transcription Factors in Single-Cell Regulatory Networks},
   author = {Zhao, Meng and Sun, Yuhan and Wang, Zhigang and Wang, Haohua},
   year   = {2026},
-  url    = {https://github.com/huazi8112/KA-UBGRN}
+  version = {v1.0.1},
+  doi    = {10.5281/zenodo.25082951},
+  url    = {https://doi.org/10.5281/zenodo.25082951}
 }
 ```

@@ -2,9 +2,9 @@
 
 Public source datasets and the exact inputs required for the paper's analyses are listed below.
 
-1. **Bundled in this unpublished local candidate** (`data/` and `results/`):
+1. **Bundled in the v1.0.1 package** (`data/` and `results/`):
    - `data/HillSDE_Synthetic/` (1.4 MB): complete synthetic benchmark (`ExpressionData.csv`, ground-truth network, uneven noisy promoter prior `A_prior_noisy_base.npz`) for immediate out-of-the-box training and Proposition 1 fallback verification.
-   - `data/mHSC-{E,GM,L}/`: standardized expression, candidate edges, GSP graphs and updated per-lineage `SHA256.json`. The four CellOracle-derived binary-prior files and three archived rewired-prior files are **withheld from this candidate** pending file-level rights confirmation. Exact prior and frozen-null mHSC experiments are therefore blocked from an out-of-the-box rerun. See [`data/MHSC_PROVENANCE_AND_LICENSE.md`](data/MHSC_PROVENANCE_AND_LICENSE.md).
+   - `data/mHSC-{E,GM,L}/`: standardized expression, candidate edges, GSP graphs and updated per-lineage `SHA256.json`. The four CellOracle-derived binary-prior files and three archived rewired-prior files are **withheld from the v1.0.1 package** pending file-level rights confirmation. Exact prior and frozen-null mHSC experiments are therefore blocked from an out-of-the-box rerun. See [`data/MHSC_PROVENANCE_AND_LICENSE.md`](data/MHSC_PROVENANCE_AND_LICENSE.md).
    - `data/{mDC,hHep}/`: `ExpressionData.csv`, `GeneOrdering.csv`, `PseudoTime.csv` and the ChIP reference network, **byte-identical to BEELINE-data v3 / BEELINE-Networks v3** ([10.5281/zenodo.3701939](https://doi.org/10.5281/zenodo.3701939), CC BY-NC 4.0).
    - `data/{mESC,hESC}/`: `GeneOrdering.csv`, `PseudoTime.csv` and the ChIP reference network are bundled; the two large `ExpressionData.csv` matrices (mESC 108.5 MB, hESC 125.6 MB) are **not bundled** because they exceed GitHub's 100 MiB single-file limit. Restore them byte-for-byte from the official archive with `scripts/prepare_external_data.py --fetch` (they were verified byte-identical to BEELINE-data v3).
    - `data/human-tfs.csv` & `data/mouse-tfs.csv`: **not bundled** pending per-source database-rights review; restored from BEELINE-Networks v3 via `scripts/prepare_external_data.py --fetch`.
@@ -29,7 +29,7 @@ Public source datasets and the exact inputs required for the paper's analyses ar
 
 ## 2. Public Data -> Paper Input Conversion (`scripts/00_prepare_data.py`)
 
-The `mDC` and `hHep` processed BEELINE folders (plus `GeneOrdering.csv`, `PseudoTime.csv` and ChIP networks for `mESC`/`hESC`) are already staged in this candidate. The two large expression matrices and the two TF lists are restored from the official archive with the dedicated fetch script:
+The `mDC` and `hHep` processed BEELINE folders (plus `GeneOrdering.csv`, `PseudoTime.csv` and ChIP networks for `mESC`/`hESC`) are already staged in the v1.0.1 package. The two large expression matrices and the two TF lists are restored from the official archive with the dedicated fetch script:
 
 ```bash
 # Download BEELINE-data.zip + BEELINE-Networks.zip (MD5-verified) and stage inputs
@@ -70,7 +70,7 @@ data/
 
 ### Exact mHSC inputs
 
-The three standardized `mHSC-E`, `mHSC-GM`, and `mHSC-L` lineage folders include their expression matrices, exact labeled candidate pairs, GSP graphs and hashes. The paper's exact CellOracle-derived binary priors and frozen rewired controls are withheld from this candidate. A locally obtained upstream CellOracle parquet can be used to generate a **new** prior for some comparisons; this does not guarantee bitwise reproduction of the curated mHSC-E prior or the stored five-graph null. For exact paper-prior arms the candidate is blocked until the exact inputs can be distributed with adequate rights evidence or recreated and verified. See [`data/MHSC_PROVENANCE_AND_LICENSE.md`](data/MHSC_PROVENANCE_AND_LICENSE.md).
+The three standardized `mHSC-E`, `mHSC-GM`, and `mHSC-L` lineage folders include their expression matrices, exact labeled candidate pairs, GSP graphs and hashes. The paper's exact CellOracle-derived binary priors and frozen rewired controls are withheld from the v1.0.1 package. A locally obtained upstream CellOracle parquet can be used to generate a **new** prior for some comparisons; this does not guarantee bitwise reproduction of the curated mHSC-E prior or the stored five-graph null. For exact paper-prior arms the exact rerun is blocked until the exact inputs can be distributed with adequate rights evidence or recreated and verified. See [`data/MHSC_PROVENANCE_AND_LICENSE.md`](data/MHSC_PROVENANCE_AND_LICENSE.md).
 
 If re-assembling custom candidate partitions from raw files, pass the ordered expression matrix, GSP graph, and labeled candidate parts in concatenation order:
 

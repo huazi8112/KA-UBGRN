@@ -1,6 +1,6 @@
 # Standalone Verification Report
 
-> **Historical test record.** The measurements below were obtained before the local v1.0.1 candidate withheld seven CellOracle-derived/frozen-prior files. They document tests of the original, fully staged research inputs; they are **not** proof that the same mHSC prior/null experiments run from the current candidate. Current candidate-specific commands and outcomes are recorded in `REPRODUCIBILITY_MATRIX.md` and the separate `RELEASE_BUILD_HANDOFF.md`.
+> **Historical test record.** The measurements below were obtained before the v1.0.1 package withheld seven CellOracle-derived/frozen-prior files. They document tests of the original, fully staged research inputs; they are **not** proof that the same mHSC prior/null experiments run from the v1.0.1 package. Current package-specific commands and outcomes are recorded in `REPRODUCIBILITY_MATRIX.md` and the separate `RELEASE_BUILD_HANDOFF.md`.
 
 This report records independent end-to-end verification checks executed strictly inside the standalone `KA-UBGRN` repository (`PYTHONPATH=<repo_root>`, zero imports from external research directories).
 
@@ -74,9 +74,9 @@ Command: `python scripts/01_run_beeline_benchmarks.py --mode run --datasets mHSC
 
 - **`.gitattributes` SHA-256 preservation**: Verified with both `core.autocrlf=true` and `core.autocrlf=false` that `results/**/*.csv -text` and `data/**/*.csv -text` preserve **45/45** SHA-256 checksums identically upon clean Git checkout.
 
-## 5. Release candidate follow-up
+## 5. v1.0.1 package follow-up
 
-- **Historical mHSC input staging (not the current candidate)**. The original research test matched all three candidate edge/label sets and TF coverage flags (20,039, 13,596 and 8,400 edges). Expression and CellOracle prior hashes matched frozen backbone caches; the curated mHSC-E prior was required. All 15 archived graphs preserved the exact in- and out-degrees of their corresponding priors. The current release candidate **does not bundle** the CellOracle-derived matrices, archived rewired graphs or direct coverage columns. This historical result does not grant rights to distribute them; consult `data/MHSC_PROVENANCE_AND_LICENSE.md` and `THIRD_PARTY_NOTICES.md`.
+- **Historical mHSC input staging (not the v1.0.1 package)**. The original research test matched all three candidate edge/label sets and TF coverage flags (20,039, 13,596 and 8,400 edges). Expression and CellOracle prior hashes matched frozen backbone caches; the curated mHSC-E prior was required. All 15 archived graphs preserved the exact in- and out-degrees of their corresponding priors. The v1.0.1 package **does not bundle** the CellOracle-derived matrices, archived rewired graphs or direct coverage columns. This historical result does not grant rights to distribute them; consult `data/MHSC_PROVENANCE_AND_LICENSE.md` and `THIRD_PARTY_NOTICES.md`.
 - **mHSC-E with the archived graphs**. The refitted full model and five-graph null had Macro-TF-AP 0.6995 and 0.6987, respectively, matching the paper at the displayed precision. The unseen-TF run used the staged expression, GSP, labeled candidates, curated CellOracle prior, and five archived rewires.
 - **mHSC-GM with the archived graphs**. All 13,596 edge keys, labels, folds and coverage flags matched. The refitted full model and five-graph null had Macro-TF-AP 0.6395 and 0.6405, respectively, matching the paper at the displayed precision.
 - **mHSC-L with the archived graphs**. All 8,400 edge keys, labels, folds and coverage flags matched. Macro-TF-AP was 0.6620 for the full model and 0.6593 for the five-graph null, matching the paper at the displayed precision. All 500 full-model Top-500 edges matched. This archived-graph run supersedes the regenerated-null comparison for exact paper reproduction.

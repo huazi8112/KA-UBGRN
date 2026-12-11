@@ -1,8 +1,8 @@
-# Provenance and Rights Review for mHSC Lineage Inputs (Local Candidate)
+# Provenance and Rights Review for mHSC Lineage Inputs (v1.0.1)
 
-This unpublished candidate contains the standardized `mHSC-E`, `mHSC-GM`, and `mHSC-L` expression matrices, labeled candidate edges and GSP graphs. It **does not include** the four CellOracle-derived prior files or the three frozen rewired-prior files from v1.0.0. The original research files remain in the internal study directory. Consequently the exact prior-dependent benchmark and frozen-null arms cannot be run solely from this candidate.
+The v1.0.1 package contains the standardized `mHSC-E`, `mHSC-GM`, and `mHSC-L` expression matrices, labeled candidate edges and GSP graphs. It **does not include** the four CellOracle-derived prior files or the three frozen rewired-prior files from v1.0.0. The original research files remain in the internal study directory. Consequently the exact prior-dependent benchmark and frozen-null arms cannot be run solely from the v1.0.1 package.
 
-Each lineage directory contains a revised `SHA256.json` for only the files present in this candidate. The hashes of withheld originals are retained in the private build handoff, not as a false claim that they are bundled here.
+Each lineage directory contains a revised `SHA256.json` for only the files present in the v1.0.1 package. The hashes of withheld originals are retained in the private build handoff, not as a false claim that they are bundled here.
 
 ---
 
@@ -18,8 +18,8 @@ Each lineage directory contains a revised `SHA256.json` for only the files prese
 
 ---
 
-## Candidate Package Boundary
+## Package Boundary
 
 - **KA-UBGRN source code** (`ka_ubgrn/`, `scripts/`, `run_pipeline.py`) is licensed under the **MIT License** (see [`../LICENSE`](../LICENSE)).
 - **Bundled mHSC expression, candidate and GSP files** require attribution to their verified direct source [CSGRN v1.0.0](https://doi.org/10.5281/zenodo.19328289), original hematopoietic [GEO GSE81682](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81682), and applicable [BEELINE-data v3](https://doi.org/10.5281/zenodo.3701939) source. `GSE98664` is an mESC accession. CSGRN CC BY does not relax applicable upstream restrictions.
-- The candidate's eight locked edge/summary tables and restored predictions have had direct CellOracle prior-coverage fields removed; retained reference labels remain subject to their BEELINE/CSGRN source terms. The two scalar Top-100 prior fractions are study-calculated aggregates, not prior edge lists. See `THIRD_PARTY_NOTICES.md` for field-level changes and attribution.
+- The package's eight locked edge/summary tables and restored predictions have had direct CellOracle prior-coverage fields removed; retained reference labels remain subject to their BEELINE/CSGRN source terms. The two scalar Top-100 prior fractions are study-calculated aggregates, not prior edge lists. See `THIRD_PARTY_NOTICES.md` for field-level changes and attribution.

@@ -35,7 +35,7 @@ from .evaluation import (
 )
 from .perturbations import inject_expression_dropout, corrupt_prior_matrix
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 __all__ = [
     "compute_inductive_physics_matrices",
