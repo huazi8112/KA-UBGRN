@@ -1,0 +1,13 @@
+{
+  "dataset": "mESC",
+  "file_sha256": "98e9c93adffdb7761bc5e6b37fa7b8e3f77ebb96d7b224721aa1b481e0628db7",
+  "keys_sha256": "356eb6a3279df494ff5473b6bb4c0f042c4798f4889ca22b1792f7a314863143",
+  "mode": "coldstart",
+  "model": "GENIE3",
+  "prior_sha256": "7201d9d803719f3ec3e11e643eb8b0bc50d3842e96e7ac284a501b8c00aae9c7",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 72701,
+  "scores_sha256": "441b0adef4622337dafc0688509ffb00db6a432b477963161ee06b2fb97cac0b",
+  "split_hash": "32e378b9c86e740669d8ebf105dab145343317b723bf8e105d96d7a46c5af5ca",
+  "x_sha256": "0f755ca873cb41b7c6335fb8b5b542d54c988804f3d1105c97286bf565227094"
+}

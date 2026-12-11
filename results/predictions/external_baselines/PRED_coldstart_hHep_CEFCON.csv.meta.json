@@ -1,0 +1,13 @@
+{
+  "dataset": "hHep",
+  "file_sha256": "565e2db425c4c357bcf598f5c192c0e37c9042b3cd83259f6c84ed21a64f5b9b",
+  "keys_sha256": "04773a0dd28f05026b1e28281b2609c158c533d59b63ac2cdc156692628e1892",
+  "mode": "coldstart",
+  "model": "CEFCON",
+  "prior_sha256": "1e95187dd905135936eee5f35aa49984b59966d903f25ef4e2914cc738c21faa",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 21812,
+  "scores_sha256": "7c82d25abc3fa202c930b62f593080262075a6e355b84f44cf8be55301956713",
+  "split_hash": "702777ca9ec7301c1a522ff6e1c57bbf845b10bb6e21eeec883678b394185270",
+  "x_sha256": "8b1dd99e3d5ada6438ee5a107b0381ada7ecf2e910e72429dccd5da0ec5d3b0a"
+}

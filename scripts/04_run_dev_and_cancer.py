@@ -45,7 +45,7 @@ def summarize_development() -> None:
 
 
 def run_dev_audit() -> None:
-    """Recompute Top-500 ChIP-seq precision, Wilson 95% CIs, and uncovered hub counts directly from edges."""
+    """Recompute Top-500 ChIP-seq precision and Wilson 95% CIs from public edges."""
     dev_dir = ROOT / "results" / "development"
     df_top = pd.read_csv(dev_dir / "FIG4_mHSC_Top500_Edges.csv")
     rows = []
@@ -55,7 +55,6 @@ def run_dev_audit() -> None:
         p = n_ver / float(len(sub))
         lo, hi = wilson_ci95(p, n=len(sub))
         ver = sub[sub["Label"] == 1]
-        uncov_tfs = sorted(ver[ver["tf_has_prior"] == 0]["TF"].unique().tolist())
         top_hubs = ver.groupby("TF").size().sort_values(ascending=False).head(6).index.tolist()
         rows.append(
             dict(
@@ -63,7 +62,7 @@ def run_dev_audit() -> None:
                 Verified_Top500=f"{n_ver}/{len(sub)}",
                 Precision_Pct=round(100.0 * p, 2),
                 Wilson_CI95=f"[{100.0 * lo:.1f}%, {100.0 * hi:.1f}%]",
-                Uncovered_Hubs=",".join(uncov_tfs[:5]),
+                Uncovered_Hubs="not distributed (CellOracle coverage)",
                 Top6_Hubs=",".join(top_hubs),
             )
         )

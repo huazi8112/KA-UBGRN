@@ -1,0 +1,13 @@
+{
+  "dataset": "mHSC-E",
+  "file_sha256": "814061a81ae90ab2f5f6a6a0fa4b6faae48466755212ffe4f9298320605d6367",
+  "keys_sha256": "c0e4fdeaf173d4fa03b30bfb510dea7135c782e14ba18be5a150f3c454ce2ee5",
+  "mode": "coldstart",
+  "model": "CSGRN",
+  "prior_sha256": "71d598eb10c1f450d9a3179b311aa3de23a972c067be1b05eb5a6eb9b59ad2ed",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 20039,
+  "scores_sha256": "66f63921ff4c0780b7df7232c6a633d4acc5e24e499f1d0afcb3e2a59a844148",
+  "split_hash": "5fd2f1fef7726994c260c04628009cb59db3767d92d73fc75f806355b47e1c64",
+  "x_sha256": "a80262f21d9e8cb27c2dcf5d909e60de81f9f9f59d43072c69b6e30dd7e60963"
+}

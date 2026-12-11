@@ -1,0 +1,13 @@
+{
+  "dataset": "mHSC-L",
+  "file_sha256": "c5547c2a901b73275c84f7a5f265be7d9576663ff5d83ae5fd6e7329e6e627c9",
+  "keys_sha256": "300b8d00d3e2a18b4562adf3751de62372f7c1fdb525ffa221787b43610e06f7",
+  "mode": "coldstart",
+  "model": "GENELink",
+  "prior_sha256": "1d087aabb675f450954f8c4602799b5c814f2f78581791c79ccd85a635a87a0c",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 8400,
+  "scores_sha256": "f72ac3fd31e2b19d09413783f707d5a9451d1550560f4e94b7dbd2914ab3b215",
+  "split_hash": "21d7a81c17de174e558e5b15abc77d0812daf788f7f033143d2c4f856f4b126a",
+  "x_sha256": "27eba115a9646131e18feb61bd2000697508d6704e9c1e1f64205e8577f730ad"
+}

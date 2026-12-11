@@ -1,0 +1,12 @@
+{
+  "version": "KA-UBGRN_v2_ScaleLock28p",
+  "seeds": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "part": "all",
+  "protocol_ver": "v5.4.1_audited"
+}

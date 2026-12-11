@@ -99,7 +99,10 @@ def draw_dense_concentric_grn(ax, lineage, zh=False):
 
     # Out-degree among verified Top-500 edges
     tf_deg = ver.groupby("TF").size().sort_values(ascending=False)
-    tf_uncov = set(ver[ver["tf_has_prior"] == 0]["TF"].unique())
+    # Per-TF CellOracle coverage indicators are withheld from the public tables.
+    # The verified GRN, hub order and precision remain reproducible; the
+    # unpublished manuscript's special prior-uncovered node outline is omitted.
+    tf_uncov = set()
 
     # Ring 1 (Inner core): Top 6 master hub TFs
     inner_tfs = tf_deg.head(6).index.tolist()
@@ -235,8 +238,6 @@ def build_fig4(lang="zh"):
                markersize=6.2, label="Master Hub TF"),
         Line2D([0], [0], marker="o", color="none", markerfacecolor="#F3A953", markeredgecolor="white",
                markersize=5.0, label="Secondary TF"),
-        Line2D([0], [0], marker="o", color="none", markerfacecolor="#C93728", markeredgecolor="#111111",
-               markeredgewidth=1.1, markersize=5.6, label="Prior-Uncovered TF"),
         Line2D([0], [0], marker="o", color="none", markerfacecolor="#D6EAF8", markeredgecolor="#3C5488",
                markersize=4.3, label="Verified Target Gene"),
     ]

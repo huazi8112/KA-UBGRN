@@ -1,0 +1,13 @@
+{
+  "dataset": "mESC",
+  "file_sha256": "8ded0c311ed0045d99880cb476c730bc132db8b1c41c8cc90cd6e44cd1931d4e",
+  "keys_sha256": "356eb6a3279df494ff5473b6bb4c0f042c4798f4889ca22b1792f7a314863143",
+  "mode": "coldstart",
+  "model": "GENELink",
+  "prior_sha256": "7201d9d803719f3ec3e11e643eb8b0bc50d3842e96e7ac284a501b8c00aae9c7",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 72701,
+  "scores_sha256": "f02d8526d461257ec8ca1e33f71277bff224d5bdd02d8b3c8f12a707a0d31aff",
+  "split_hash": "32e378b9c86e740669d8ebf105dab145343317b723bf8e105d96d7a46c5af5ca",
+  "x_sha256": "0f755ca873cb41b7c6335fb8b5b542d54c988804f3d1105c97286bf565227094"
+}

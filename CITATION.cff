@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use KA-UBGRN, cite the software version actually used and the associated paper when available."
+title: "KA-UBGRN: Coverage-Aware Kolmogorov–Arnold Prior Fusion for Unseen Transcription Factors in Single-Cell Regulatory Networks"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Meng
+    affiliation: "School of Mathematics and Statistics, Hainan University, Haikou 570228, People's Republic of China"
+  - family-names: Sun
+    given-names: Yuhan
+    affiliation: "School of Economics and Management, Tongji University, Shanghai 200092, People's Republic of China"
+  - family-names: Wang
+    given-names: Zhigang
+    affiliation: "School of Mathematics and Statistics, Hainan University, Haikou 570228, People's Republic of China"
+  - family-names: Wang
+    given-names: Haohua
+    affiliation: "School of Mathematics and Statistics, Hainan University, Haikou 570228, People's Republic of China"
+repository-code: "https://github.com/huazi8112/KA-UBGRN"

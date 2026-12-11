@@ -1,0 +1,13 @@
+{
+  "dataset": "mHSC-GM",
+  "file_sha256": "6c03b18b796dac9d6a5b49b5a2ead61348082c95255e1bc20f5dd6d737e7796b",
+  "keys_sha256": "a1919d544a4ae6b036141e97ef82e2d6396c126c9e3b5b45c4ba35aad48a1bda",
+  "mode": "coldstart",
+  "model": "scMGATGRN",
+  "prior_sha256": "dd87fee9a9d53947cc1c50fb710512f4c0641a250f4a5baf044c6beb2aefbfc7",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 13596,
+  "scores_sha256": "be6efc3b3c8bb50f3d41d1df58b9c20218f403e369fe368c8aadac680b0ca7b5",
+  "split_hash": "5b67869b4d682a5b83489d6cb39da55ee081ebad622de5b66167acb7ca1206a3",
+  "x_sha256": "52e8f4ad52df57da946bc8bd54fb5e16e1b1b3cf0f31120c3d49ef876c8f2cd0"
+}

@@ -1,7 +1,5 @@
 {
   "ExpressionData.csv": "36cdf153b4ac7f00ab0248207d12ecf5cc047e986b13c6b6a9c0f615b4b8a967",
   "edges1.csv": "c32b2602d58c0ba6524a0c7efdb127f3dbd84c8ebcbc7a9e63d5413a0070308f",
-  "candidate_edges.csv": "8d8d42d849e94abbb3a684598c54a36484e5375689e27270f70ae1fcfa42e926",
-  "../priors/mHSC-GM_rewired_priors.npz": "35735673d6e1f5f2bd60761cb59b330c57d6b5cd1f2fa677c8da0fc544662e1f",
-  "../priors/mHSC-GM_celloracle_prior.npz": "c1c250e7bf2a02f2a629df7247b54101528e0806e857db8af67e8a2a417524f5"
+  "candidate_edges.csv": "8d8d42d849e94abbb3a684598c54a36484e5375689e27270f70ae1fcfa42e926"
 }

@@ -40,6 +40,11 @@ from ka_ubgrn.data_utils import (
     load_paper_mhsc_dataset,
 )
 
+_SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS_DIR))
+from prepare_external_data import EXPECTED as BEELINE_EXPECTED, TF_LISTS as BEELINE_TF_LISTS  # noqa: E402
+
 BEELINE_7 = ["mESC", "mDC", "mHSC-E", "mHSC-GM", "mHSC-L", "hESC", "hHep"]
 
 
@@ -67,13 +72,19 @@ def check_workspace(data_root: Path) -> None:
         f"{len(edges)} edges, {len(tfs)} TFs ({n_cov}/{len(tfs)} prior-covered)"
     )
 
-    # 2. Schema check on bundled TF reference lists
-    for fn in ["human-tfs.csv", "mouse-tfs.csv"]:
+    # 2. Schema check on TF reference lists. These are external (BEELINE-Networks v3):
+    #    report a clear NOT-STAGED state instead of failing, and flag any hash mismatch as corruption.
+    for fn, want_sha in BEELINE_TF_LISTS.items():
         p = ROOT / "data" / fn
-        assert p.exists(), f"Missing bundled TF list: {p}"
+        if not p.exists():
+            print(f"[SKIP] data/{fn}: NOT STAGED (external). Run: python scripts/prepare_external_data.py --fetch")
+            continue
         df_tf = pd.read_csv(p)
-        assert len(df_tf) > 100, f"Unexpectedly short TF list: {fn}"
-        print(f"[OK] data/{fn}: {len(df_tf)} rows, columns={list(df_tf.columns)}")
+        actual_sha = sha256_file(p).upper()
+        if actual_sha != want_sha:
+            print(f"[FAIL] data/{fn}: CORRUPTED/different version (sha {actual_sha[:16]}... != expected {want_sha[:16]}...)")
+        else:
+            print(f"[OK] data/{fn}: {len(df_tf)} rows, columns={list(df_tf.columns)}")
 
     # 3. Verify SHA-256 and row counts for every locked CSV in results/MANIFEST.csv
     manifest_path = ROOT / "results" / "MANIFEST.csv"
@@ -90,8 +101,10 @@ def check_workspace(data_root: Path) -> None:
         verified += 1
     print(f"[OK] Verified SHA-256 & row counts for {verified}/{len(manifest)} locked CSVs in results/MANIFEST.csv")
 
-    # 4. Schema check for any locally staged raw BEELINE archives
+    # 4. Schema check for the four upstream BEELINE datasets (mESC/mDC/hESC/hHep).
+    #    Distinguish NOT STAGED (external, fetchable) from CORRUPTED/different version (hash mismatch).
     found_beeline = 0
+    beeline_issues = 0
     for ds in BEELINE_7:
         ds_dir = data_root / ds
         if ds in MHSC_PAPER_COUNTS:
@@ -100,11 +113,28 @@ def check_workspace(data_root: Path) -> None:
                 found_beeline += 1
             continue
         net_f = ds_dir / BEELINE_CHIP_FILENAMES[ds]
-        if (ds_dir / "ExpressionData.csv").exists() and (ds_dir / "GeneOrdering.csv").exists() and net_f.exists():
-            found_beeline += 1
+        expected_map = BEELINE_EXPECTED.get(ds, {})
+        if not (ds_dir / "ExpressionData.csv").exists():
+            print(f"[SKIP] data/{ds}: NOT STAGED (external). Run: python scripts/prepare_external_data.py --fetch --datasets {ds}")
+            continue
+        if not ((ds_dir / "GeneOrdering.csv").exists() and net_f.exists()):
+            print(f"[FAIL] data/{ds}: incomplete staging (GeneOrdering/network missing) despite present expression matrix.")
+            beeline_issues += 1
+            continue
+        for fn, want_sha in expected_map.items():
+            fp = ds_dir / fn
+            if not fp.is_file():
+                continue
+            actual_sha = sha256_file(fp).upper()
+            if actual_sha != want_sha:
+                print(f"[FAIL] data/{ds}/{fn}: CORRUPTED/different version (sha {actual_sha[:16]}... != expected {want_sha[:16]}...)")
+                beeline_issues += 1
+        found_beeline += 1
     print(f"[INFO] Optional upstream BEELINE datasets staged under {data_root}: {found_beeline}/{len(BEELINE_7)}")
     if found_beeline < len(BEELINE_7):
-        print("       See DATA_SOURCES.md to stage BEELINE v3 (Zenodo 10.5281/zenodo.3701939), CellOracle, and GEO cohorts.")
+        print("       See DATA_SOURCES.md to stage BEELINE v3 (Zenodo 10.5281/zenodo.3701939) via scripts/prepare_external_data.py --fetch.")
+    if beeline_issues:
+        print(f"[FAIL] {beeline_issues} staged BEELINE file(s) differ from the paper's expected inputs; re-fetch or inspect before running.")
 
 
 def build_prior_cmd(prior_table: Path | None, dataset: str | None, scale: str, data_root: Path, target_csv: Path | None, out_npz: Path) -> None:

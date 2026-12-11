@@ -18,6 +18,18 @@ env/
 tmp/
 .DS_Store
 
+# Large upstream expression matrices and the external-data download cache.
+# These are restored byte-for-byte by scripts/prepare_external_data.py and
+# must not be committed to the repository.
+data/hESC/ExpressionData.csv
+data/mESC/ExpressionData.csv
+data/.beeline_cache/
+
+# External TF reference lists (BEELINE-Networks v3): restored via
+# scripts/prepare_external_data.py pending per-source database-rights review.
+data/human-tfs.csv
+data/mouse-tfs.csv
+
 # IDE settings
 .vscode/
 .idea/

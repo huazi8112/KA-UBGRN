@@ -1,0 +1,13 @@
+{
+  "dataset": "hESC",
+  "file_sha256": "a6dbeead759f1a294ac94082dae9d237b3777db4fa14d9c80ecd3b0a63f18a28",
+  "keys_sha256": "295e152ae6522e3a780b6c4cab535d5730a3038ea896855b9808301deec389a4",
+  "mode": "coldstart",
+  "model": "scMGATGRN",
+  "prior_sha256": "c782da798fea74472f97ca5eb3c3ddb26aec52b5517fa46a693cb053c1270853",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 26864,
+  "scores_sha256": "6229b20ed4fd130aef6bb6dd64bbd94fcb90fa96b2efc1ae662665c4ff4d67eb",
+  "split_hash": "4f295c05870eb5db9a60ffd2fe540f807e29e1b3a2f1fcb8e7508430e7628bb4",
+  "x_sha256": "757682aef4faec8b8149a8852942978b819fbdac9181d03c9e5f8f29144f6b3f"
+}

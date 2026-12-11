@@ -1,0 +1,13 @@
+{
+  "dataset": "mDC",
+  "file_sha256": "eb44a8e5db93397d56d40543ad109a5d5a107f4f153935ed2cb368b05fdf38a5",
+  "keys_sha256": "9b22a788e0c3a190009e30c8441f74f7366129a584633153086bab1a6a6d8e00",
+  "mode": "coldstart",
+  "model": "GENELink",
+  "prior_sha256": "67b4519385462d9ff784f38c131ea5768e8f16ebdb4816ea2231a2f42a238d57",
+  "protocol_ver": "v5.4.1_audited",
+  "row_count": 2258,
+  "scores_sha256": "3df05621e06c36d7a9557c8f62cc33ffbb575d63f6bda5ecc2e3fbc9ec096073",
+  "split_hash": "b0b520c2eb4327325c89e6598ca210d699c545a77d82dcafa75896721a3ffe66",
+  "x_sha256": "8278b90d513c7e5fb48f043bcd7c9d4163108256f44435716ea64f5840aad270"
+}
