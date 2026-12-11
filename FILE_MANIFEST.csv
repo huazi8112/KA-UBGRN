@@ -1,7 +1,7 @@
 path,bytes,sha256,origin,rights_review
 .gitattributes,313,1d6e7a76d97de84005aae7f5bfdea922c426baa56fda271606b100f850d84a30,github-main-8444c61,see THIRD_PARTY_NOTICES.md
 .gitignore,757,d1635633bb77b03eb08cb921887face0d2a3ff7cb07e3d11fa7ce155163e4ae4,github-main-8444c61 (candidate-modified),see THIRD_PARTY_NOTICES.md
-.zenodo.json,2448,a7f4c8be5183af5a677dfdd2fdcb70a983e8fa34e6034718aca1ef8278ad6fa4,candidate-authored,see THIRD_PARTY_NOTICES.md
+.zenodo.json,2452,2d6516ba40f8bc55be6b7f6f39d6c6e4d3dc950faaf228dd6997ad50939de9b8,candidate-authored,see THIRD_PARTY_NOTICES.md
 CITATION.cff,1005,2e92e9738466678960a691e927b157cfef431fde388634907f624259a76b1b02,candidate-authored,see THIRD_PARTY_NOTICES.md
 configs/paper_v2_run_config.json,160,4c5b2d5e96b3492fb32624c9b615b03f6a5b2d50f69265c707771d679c8a4852,v2_release/v2_run_config.json,author-produced configuration
 data/hESC/GeneOrdering.csv,768406,2ea378fcfbaf7928cede47074a4e1ccefc935aee468ca3fc67839538702591d3,data/hESC/GeneOrdering.csv,CONDITIONAL: byte-identical to BEELINE v3; CC BY-NC 4.0; see THIRD_PARTY_NOTICES.md
