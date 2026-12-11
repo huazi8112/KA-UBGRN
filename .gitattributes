@@ -1,3 +1,6 @@
+# Preserve exact checkout bytes regardless of core.autocrlf.
+* -text
+
 # Preserve exact byte-for-byte line endings for SHA-256-verified CSV data & results
 results/**/*.csv -text
 data/**/*.csv -text
@@ -5,7 +8,5 @@ data/**/*.csv -text
 *.pdf binary
 *.png binary
 
-# Standard LF normalization for Python source and Markdown docs
+# Python sources use LF in both Git objects and checkouts.
 *.py text eol=lf
-*.md text eol=lf
-*.txt text eol=lf
