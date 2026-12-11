@@ -1,0 +1,2 @@
+Target,Entrez,Gene_Mapping,Probe_Count,KD_Log2_Delta_1,KD_Log2_Delta_2,KD_Direction,RNASeq_Concordant_Response
+HNF4A,3172,current,6.0,-0.6497062740000001,-0.8040988864999998,lower_in_both,True
