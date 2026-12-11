@@ -99,10 +99,15 @@ def draw_dense_concentric_grn(ax, lineage, zh=False):
 
     # Out-degree among verified Top-500 edges
     tf_deg = ver.groupby("TF").size().sort_values(ascending=False)
-    # Per-TF CellOracle coverage indicators are withheld from the public tables.
-    # The verified GRN, hub order and precision remain reproducible; the
-    # unpublished manuscript's special prior-uncovered node outline is omitted.
+    # Optional, locally recovered CellOracle coverage; this file is Git-ignored.
+    coverage_path = ROOT / "data" / ".external_celloracle" / "Fig4_TF_coverage.csv"
     tf_uncov = set()
+    if coverage_path.is_file() and os.environ.get("KA_UBGRN_SKIP_LOCAL_COVERAGE") != "1":
+        cov = pd.read_csv(coverage_path)
+        block = cov.loc[cov.Lineage.eq(lineage), ["TF", "tf_has_prior"]]
+        if len(block) != len(top500) or not block.TF.reset_index(drop=True).equals(top500.TF.reset_index(drop=True)):
+            raise ValueError(f"Local Fig. 4 coverage does not align with {lineage}")
+        tf_uncov = set(block.loc[block.tf_has_prior.eq(0), "TF"])
 
     # Ring 1 (Inner core): Top 6 master hub TFs
     inner_tfs = tf_deg.head(6).index.tolist()
@@ -241,6 +246,12 @@ def build_fig4(lang="zh"):
         Line2D([0], [0], marker="o", color="none", markerfacecolor="#D6EAF8", markeredgecolor="#3C5488",
                markersize=4.3, label="Verified Target Gene"),
     ]
+    if ((ROOT / "data" / ".external_celloracle" / "Fig4_TF_coverage.csv").is_file()
+            and os.environ.get("KA_UBGRN_SKIP_LOCAL_COVERAGE") != "1"):
+        leg_net_handles.insert(2, Line2D([0], [0], marker="o", color="none",
+                                          markerfacecolor="#C93728", markeredgecolor="#111111",
+                                          markeredgewidth=1.1, markersize=5.6,
+                                          label="Prior-Uncovered TF"))
     fig.legend(handles=leg_net_handles, frameon=False, fontsize=5.1, ncol=4,
                loc="center", bbox_to_anchor=(0.525, 0.545), handletextpad=0.25, columnspacing=0.80)
 

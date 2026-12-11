@@ -1,4 +1,4 @@
-"""Reproduce Figures 2–5 directly from bundled curated CSVs in results/ using relative paths."""
+"""Redraw Figures 2–5 from locked results; run prepare_hnf4a_data.py --fetch for Fig. 5f."""
 
 from __future__ import annotations
 

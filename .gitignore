@@ -24,6 +24,8 @@ tmp/
 data/hESC/ExpressionData.csv
 data/mESC/ExpressionData.csv
 data/.beeline_cache/
+data/.external_hnf4a/
+data/.external_celloracle/
 
 # External TF reference lists (BEELINE-Networks v3): restored via
 # scripts/prepare_external_data.py pending per-source database-rights review.

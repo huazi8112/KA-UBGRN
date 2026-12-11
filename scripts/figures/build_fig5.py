@@ -78,8 +78,12 @@ def build_fig5(lang="zh"):
     df_149 = pd.read_csv(os.path.join(DOWN_TAB, "V2_GSE149614_ZERO_SHOT_SENSITIVITY.csv"))
     df_lopo = pd.read_csv(os.path.join(DOWN_TAB, "V2_HCC_LOPO_SENSITIVITY.csv"))
     df_pat = pd.read_csv(os.path.join(HCC_CASE, "hnf4a_patient_target_effects.csv"))
-    df_ctl = pd.read_csv(os.path.join(HCC_CASE, "hnf4a_assay_control.csv"))
-    df_ev = pd.read_csv(os.path.join(HCC_CASE, "hnf4a_locked_edge_evidence.csv"))
+    # Processed GEO GSE199068 columns are restored locally; see prepare_hnf4a_data.py.
+    local_hnf = ROOT / "data" / ".external_hnf4a"
+    if not (local_hnf / "hnf4a_assay_control.csv").is_file() or not (local_hnf / "hnf4a_locked_edge_evidence.csv").is_file():
+        raise FileNotFoundError("Fig. 5f requires local GEO recovery: python scripts/prepare_hnf4a_data.py --fetch")
+    df_ctl = pd.read_csv(local_hnf / "hnf4a_assay_control.csv")
+    df_ev = pd.read_csv(local_hnf / "hnf4a_locked_edge_evidence.csv")
 
     fig = plt.figure(figsize=(7.09, 8.75), dpi=300)
     gs = GridSpec(3, 2, figure=fig, height_ratios=[1.0, 1.0, 1.0],
