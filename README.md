@@ -9,9 +9,9 @@ Official standalone Python package, bundled synthetic benchmark, SHA-256-verifie
 
 > **KA-UBGRN: Coverage-Aware Kolmogorov–Arnold Prior Fusion for Unseen Transcription Factors in Single-Cell Regulatory Networks**    
 > Meng Zhao<sup>1,3,#</sup>, Yuhan Sun<sup>2,#</sup>, Zhigang Wang<sup>1,3</sup>, and Haohua Wang<sup>1,3,*</sup>  
-> <sup>1</sup>School of Mathematics and Statistics, Hainan University, Haikou 570228, China  
+> <sup>1</sup>School of Mathematics and Statistics, Hainan University, Haikou, 570228, Hainan, People's Republic of China  
 > <sup>2</sup>School of Economics and Management, Tongji University, Shanghai 200092, People's Republic of China  
-> <sup>3</sup>Key Laboratory of Engineering Modeling and Statistical Computation of Hainan Province, Hainan University, Haikou 570228, China  
+> <sup>3</sup>Key Laboratory of Engineering Modeling and Statistical Computation of Hainan Province, Hainan University, Haikou, 570228, Hainan, People's Republic of China  
 > <sup>#</sup>Equal contribution · <sup>*</sup>Correspondence: `huazi8112@hainanu.edu.cn`
 
 ---

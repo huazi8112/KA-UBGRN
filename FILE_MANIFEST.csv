@@ -1,8 +1,8 @@
 path,bytes,sha256,origin,rights_review
 .gitattributes,313,1d6e7a76d97de84005aae7f5bfdea922c426baa56fda271606b100f850d84a30,github-main-8444c61,see THIRD_PARTY_NOTICES.md
 .gitignore,757,d1635633bb77b03eb08cb921887face0d2a3ff7cb07e3d11fa7ce155163e4ae4,github-main-8444c61 (candidate-modified),see THIRD_PARTY_NOTICES.md
-.zenodo.json,2452,2d6516ba40f8bc55be6b7f6f39d6c6e4d3dc950faaf228dd6997ad50939de9b8,candidate-authored,see THIRD_PARTY_NOTICES.md
-CITATION.cff,1005,2e92e9738466678960a691e927b157cfef431fde388634907f624259a76b1b02,candidate-authored,see THIRD_PARTY_NOTICES.md
+.zenodo.json,2608,35c35784e0880fbde057b7f31f78815b5f67c6504e14bae411f2e2f91ab20a01,candidate-authored,see THIRD_PARTY_NOTICES.md
+CITATION.cff,1032,15412e1b7775d06f4ff3b01d49abc254a42108ebd1f5ee1f3ca4469f25038ee3,candidate-authored,see THIRD_PARTY_NOTICES.md
 configs/paper_v2_run_config.json,160,4c5b2d5e96b3492fb32624c9b615b03f6a5b2d50f69265c707771d679c8a4852,v2_release/v2_run_config.json,author-produced configuration
 data/hESC/GeneOrdering.csv,768406,2ea378fcfbaf7928cede47074a4e1ccefc935aee468ca3fc67839538702591d3,data/hESC/GeneOrdering.csv,CONDITIONAL: byte-identical to BEELINE v3; CC BY-NC 4.0; see THIRD_PARTY_NOTICES.md
 data/hESC/hESC-ChIP-seq-network.csv,5191494,4484a32ab1a83ed1f37083c6f0fa510384b4005a4fc0bccf33ff9919d44968c2,data/hESC/hESC-ChIP-seq-network.csv,CONDITIONAL: byte-identical to BEELINE v3; CC BY-NC 4.0; see THIRD_PARTY_NOTICES.md
@@ -55,7 +55,7 @@ ka_ubgrn/perturbations.py,1494,36a4c0210496aa370144c0d04458b76432e5f3ec5a805ca39
 ka_ubgrn/pipeline.py,22265,87de5066b7b161fc83d9d75ac544fc2b7aa9cb66b2eb7d6562f84da4ea3926cc,github-main-8444c61,see THIRD_PARTY_NOTICES.md
 ka_ubgrn/prior_transfer.py,6365,529a318569db9eccd248331dad1bc5a3e402a56c3c6392807b2acb65a560aecf,github-main-8444c61,see THIRD_PARTY_NOTICES.md
 LICENSE,1104,3fe3e634383df4c9175ad4d2dbf2a7014cd3187ace55d907f1616a3bd7396293,github-main-8444c61 (candidate-modified),see THIRD_PARTY_NOTICES.md
-README.md,12398,ddb0723668b07f47cd891f2bce658a858fce8c44a34456a64bfc1cd56e7a3d1e,github-main-8444c61 (candidate-modified),see THIRD_PARTY_NOTICES.md
+README.md,12458,cbfbf0adeac7040a71be01d21b1c862337655727f5af0ed39ae6b1ba93ebd40b,github-main-8444c61 (candidate-modified),see THIRD_PARTY_NOTICES.md
 REPRODUCIBILITY_MATRIX.md,7643,f9545ed43180e7c3ac2c750c5e708436ccfb8bd56ed9d5b9ed54888c8e72ff82,candidate-authored,see THIRD_PARTY_NOTICES.md
 requirements.txt,218,671a56adecfc0f208bfd4e0bff63420fad5dcd26f5e9fbdfc38c5d48809be70a,github-main-8444c61,see THIRD_PARTY_NOTICES.md
 results/ablations_and_kan/V2_1DKAN_Spline_Curves_7DS.csv,126586,31d71d279e0c897c2500b946965b10cff225f6e7b3c57958d9590f2426bc7fca,github-main-8444c61,see THIRD_PARTY_NOTICES.md
